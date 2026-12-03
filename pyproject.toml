@@ -13,7 +13,7 @@ fastapi = "^0.162.5"
 uvicorn = "^0.54.0"
 requests = "^2.34.2"
 websockets = "^16.1"
-httpx = "^0.28"
+httpx = "^0.29"
 
 [tool.poetry.scripts]
 start = "server:start"
